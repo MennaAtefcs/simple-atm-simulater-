@@ -10,11 +10,11 @@ A C++ console application that simulates basic ATM banking operations, developed
 - Session summary upon exit
 
 ## Team Members (Section 16)
-- Malak Yasser (26030120)
+- Malak Yasser (26030100)
 - Menna Allah Atef (26030214)
 - Manar Saeed Mohamed (26030273)
 - Malak Mohamed Elsayed (26030192)
-- Mayar Mamdouh Mohamed (26030030)
+- Mayar Mamdouh Mohamed (26030090)
 
 ## Repository Link
 https://github.com/MennaAtefcs/simple-atm-simulator-

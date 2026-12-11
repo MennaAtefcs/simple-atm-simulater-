@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="simple atm simulater/simple atm simulater.vcxproj" Id="6a019ad0-241d-4e68-83aa-99fa5cbcfeaf" />
+</Solution>
